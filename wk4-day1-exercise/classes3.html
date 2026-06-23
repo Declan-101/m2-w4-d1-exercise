@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Function as Class</h2>
+
+<div id="output"></div>
+
+<script>
+function Person(firstName, lastName, age) {
+    this.firstName = firstName || "unknown";
+    this.lastName = lastName || "unknown";
+    this.age = age || 25;
+
+    this.getFullName = function() {
+        return this.firstName + " " + this.lastName;
+    };
+}
+
+var person1 = new Person("James", "Bond", 50);
+var person2 = new Person("Wonder", "Woman");
+
+document.getElementById("output").innerHTML =
+    `<p>${person1.getFullName()}</p>
+     <p>${person2.getFullName()}</p>`;
+</script>
+
+</body>
+</html>

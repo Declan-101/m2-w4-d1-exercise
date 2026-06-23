@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Constructors</h2>
+
+<div id="output"></div>
+
+<script>
+function Vehicle(name, maker) {
+    this.name = name;
+    this.maker = maker;
+}
+
+var car1 = new Vehicle('Focus', 'Ford');
+var car2 = new Vehicle('Elantra', 'Hyundai');
+
+document.getElementById("output").innerHTML =
+    `<p>${car1.name}</p>
+     <p>${car2.name}</p>`;
+</script>
+
+</body>
+</html>
